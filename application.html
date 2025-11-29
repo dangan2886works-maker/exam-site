@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="北海道道立高等学校入学者選抜の出願手続きガイド - オンライン入力から書類提出まで">
+    <title>出願手続き | 北海道道立高等学校入学者選抜ガイド 2026</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <span class="logo-icon">🎓</span>
+                <span>北海道高校入試ガイド</span>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">ホーム</a>
+                <a href="schedule.html" class="nav-link">日程</a>
+                <a href="application.html" class="nav-link active">出願手続き</a>
+                <a href="selection.html" class="nav-link">選抜方法</a>
+                <a href="general.html" class="nav-link">一般選抜</a>
+                <a href="recommendation.html" class="nav-link">推薦選抜</a>
+            </nav>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>📄 出願手続き</h1>
+            <p class="hero-subtitle">ステップバイステップで解説</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <!-- 出願の流れ -->
+        <section class="section">
+            <div class="content-box">
+                <h2 class="text-primary mb-lg">出願の流れ（全体像）</h2>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">📅</div>
+                        <h4 class="card-title">ステップ1</h4>
+                        <p class="card-description">
+                            <strong>オンライン入力</strong><br>
+                            12月5日から出願情報をウェブで入力。写真データも ップロードできます。
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">📝</div>
+                        <h4 class="card-title">ステップ2</h4>
+                        <p class="card-description">
+                            <strong>書類準備</strong><br>
+                            入学願書に収入証紙を貼付。写真台紙、その他必要書類を準備します。
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">🏫</div>
+                        <h4 class="card-title">ステップ3</h4>
+                        <p class="card-description">
+                            <strong>中学校へ提出</strong><br>
+                            1月19日〜22日に書類を中学校長を経由して出願先の高校へ提出します。
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">✅</div>
+                        <h4 class="card-title">ステップ4</h4>
+                        <p class="card-description">
+                            <strong>受検票受領</strong><br>
+                            2月3日〜13日の間に、中学校を通じて受検票を受け取ります。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 詳細な手続き -->
+        <section class="section">
+            <div class="content-box">
+                <h2 class="text-primary mb-lg">詳細な手続き</h2>
+
+                <div class="tabs">
+                    <button class="tab active" data-tab="online-input">オンライン入力</button>
+                    <button class="tab" data-tab="required-docs">必要書類</button>
+                    <button class="tab" data-tab="submission">書類提出</button>
+                    <button class="tab" data-tab="change">出願変更</button>
+                </div>
+
+                <!-- オンライン入力 -->
+                <div id="online-input" class="tab-content active">
+                    <h3 class="text-primary mb-md">💻 オンライン入力の詳細</h3>
+
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-date">入力期間</div>
+                            <div class="timeline-title">令和7年12月5日(金) 〜 令和8年1月22日(木)正午</div>
+                            <div class="timeline-description">
+                                ウェブ上の出願情報電子申請システム（申請システム）により必要事項を入力・申請します。
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-date">入力内容</div>
+                            <div class="timeline-title">出願者情報の入力</div>
+                            <div class="timeline-description">
+                                • 氏名、生年月日、現住所<br>
+                                • 保護者等の情報<br>
+                                • 出願先高等学校・課程・学科<br>
+                                • 第2志望・第3志望（該当する場合）<br>
+                                • 特別な配慮の希望の有無
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-date">写真データ</div>
+                            <div class="timeline-title">写真のアップロード</div>
+                            <div class="timeline-description">
+                                <strong>方法1（推奨）：</strong>申請システム上で写真データ（10MB以内）をアップロード<br>
+                                <strong>方法2：</strong>出願前6ヶ月以内の写真（縦7cm×横5cm）を写真台紙に貼付<br>
+                                <br>
+                                ※どちらか一方で構いません。上半身を正面から撮影した写真を使用してください。
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-date">入力後</div>
+                            <div class="timeline-title">願書の印刷</div>
+                            <div class="timeline-description">
+                                入力・申請後、入学願書（ウェブ申請用）と写真台紙・受検票をA4用紙に片面で印刷します。写真台紙と受検票は切り離さないでください。
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-box mt-lg" style="background: #fef3c7; border-left: 4px solid #f59e0b;">
+                        <h4 class="text-primary mb-sm">⚠️ 重要な注意事項</h4>
+                        <ul style="line-height: 2;">
+                            <li>オンライン入力だけでは出願は完了しません。印刷した書類を中学校経由で提出する必要があります。</li>
+                            <li>第2志望・第3志望を希望しない場合は「－（第○志望なし）」を選択してください。</li>
+                            <li>保護者の間で住所が異なる場合は、出願者の生活の本拠となっている所の保護者を入力してください。</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 必要書類 -->
+                <div id="required-docs" class="tab-content">
+                    <h3 class="text-primary mb-md">📋 必要書類一覧</h3>
+
+                    <div class="content-box mb-lg">
+                        <h4 class="text-primary mb-md">一般入学者選抜の場合</h4>
+                        <div style="overflow-x: auto;">
+                            <table style="width: 100%; border-collapse: collapse;">
+                                <thead>
+                                    <tr
+                                        style="background: var(--bg-gray); border-bottom: 2px solid var(--border-color);">
+                                        <th style="padding: var(--spacing-sm); text-align: left;">書類名</th>
+                                        <th style="padding: var(--spacing-sm); text-align: left;">内容・注意点</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr style="border-bottom: 1px solid var(--border-color);">
+                                        <td style="padding: var(--spacing-sm);"><strong>入学願書</strong></td>
+                                        <td style="padding: var(--spacing-sm);">
+                                            オンライン入力後に印刷。北海道収入証紙（入学検定料）を貼付
+                                        </td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid var(--border-color);">
+                                        <td style="padding: var(--spacing-sm);"><strong>写真台紙</strong></td>
+                                        <td style="padding: var(--spacing-sm);">
+                                            データアップロード済みの場合は貼付不要。未アップロードの場合は写真（縦7cm×横5cm）を貼付
+                                        </td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid var(--border-color);">
+                                        <td style="padding: var(--spacing-sm);"><strong>住民票の写し</strong></td>
+                                        <td style="padding: var(--spacing-sm);">
+                                            高校から求められた場合のみ提出。令和8年1月以降に交付されたもの（個人番号記載なし）
+                                        </td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid var(--border-color);">
+                                        <td style="padding: var(--spacing-sm);"><strong>隣接学区等就学承認通知書</strong></td>
+                                        <td style="padding: var(--spacing-sm);">
+                                            通学区域規則第4条第1項第2号または第3号により出願する場合のみ
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: var(--spacing-sm);"><strong>個人調査書</strong></td>
+                                        <td style="padding: var(--spacing-sm);">
+                                            中学校長が作成。2月13日〜18日正午に中学校から高校へ送付
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="content-box">
+                        <h4 class="text-primary mb-md">推薦入学者選抜の場合（追加書類）</h4>
+                        <div style="overflow-x: auto;">
+                            <table style="width: 100%; border-collapse: collapse;">
+                                <thead>
+                                    <tr
+                                        style="background: var(--bg-gray); border-bottom: 2px solid var(--border-color);">
+                                        <th style="padding: var(--spacing-sm); text-align: left;">書類名</th>
+                                        <th style="padding: var(--spacing-sm); text-align: left;">内容・注意点</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr style="border-bottom: 1px solid var(--border-color);">
+                                        <td style="padding: var(--spacing-sm);"><strong>自己推薦書</strong></td>
+                                        <td style="padding: var(--spacing-sm);">
+                                            全日制課程用または定時制課程用。出願の動機や理由、適性等を記入
+                                        </td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid var(--border-color);">
+                                        <td style="padding: var(--spacing-sm);"><strong>農業自営予定者説明書</strong></td>
+                                        <td style="padding: var(--spacing-sm);">
+                                            農業に関する学科で将来自家経営に従事する希望者のみ
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: var(--spacing-sm);"><strong>漁業自営予定者説明書</strong></td>
+                                        <td style="padding: var(--spacing-sm);">
+                                            水産に関する学科で将来自家経営に従事する希望者のみ
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 書類提出 -->
+                <div id="submission" class="tab-content">
+                    <h3 class="text-primary mb-md">📮 書類提出の方法</h3>
+
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-date">提出期間</div>
+                            <div class="timeline-title">令和8年1月19日(月) 〜 1月22日(木)正午</div>
+                            <div class="timeline-description">
+                                <strong>受付時間：</strong>9:00〜16:30（最終日は12:00まで）<br>
+                                ※定時制課程で就職内定証明書を添付できる者は2月27日まで
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-date">提出方法</div>
+                            <div class="timeline-title">中学校長を経由</div>
+                            <div class="timeline-description">
+                                原則として、在籍する中学校長を経由して出願先の高等学校長に提出します。<br>
+                                <br>
+                                <strong>例外：</strong>18歳以上の成人（2008年4月1日以前出生）は、直接高校へ提出可能です。
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-date">郵送の場合</div>
+                            <div class="timeline-title">一般書留速達または簡易書留速達</div>
+                            <div class="timeline-description">
+                                中学校から高校へ郵送する場合は、封筒の表面に「入学願書」と朱書きし、期限までに必着するよう送付してください。
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-date">受理後</div>
+                            <div class="timeline-title">入学願書受付票の交付</div>
+                            <div class="timeline-description">
+                                高校が入学願書を受け付けると、速やかに入学願書受付票が中学校長に交付されます。
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-box mt-lg" style="background: #dbeafe; border-left: 4px solid #3b82f6;">
+                        <h4 class="text-primary mb-sm">💡 提出時のポイント</h4>
+                        <ul style="line-height: 2;">
+                            <li>オンライン入力と書類提出の両方を行って初めて出願が完了します</li>
+                            <li>収入証紙は同一高校への出願者分を一括して貼り付けることも可能です</li>
+                            <li>写真台紙と受検票は切り離さずに提出してください</li>
+                            <li>余裕を持って早めに提出することをおすすめします</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 出願変更 -->
+                <div id="change" class="tab-content">
+                    <h3 class="text-primary mb-md">🔄 出願変更について</h3>
+
+                    <div class="content-box mb-lg">
+                        <h4 class="text-primary mb-md">一般の場合の出願変更</h4>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-date">変更期間</div>
+                                <div class="timeline-title">令和8年1月27日(火) 〜 2月2日(月)午後4時</div>
+                                <div class="timeline-description">
+                                    <strong>受付時間：</strong>9:00〜16:30（最終日は16:00まで、日曜・土曜を除く）<br>
+                                    １回に限り、出願先の変更が可能です。
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-date">変更可能範囲</div>
+                                <div class="timeline-title">同一課程内での変更</div>
+                                <div class="timeline-description">
+                                    • 当初出願した高校の同一課程の他の学科<br>
+                                    • 他の高校の同一課程の学科<br>
+                                    <br>
+                                    普通科等に変更する場合は、通学区域規則が適用されます。
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-date">手続き</div>
+                                <div class="timeline-title">出願変更願の提出</div>
+                                <div class="timeline-description">
+                                    1. 出願変更願を中学校長経由で当初出願した高校長に提出<br>
+                                    2. 高校長から出願変更承認書を受領<br>
+                                    3. 当初の高校から変更先の高校へ書類が送付される<br>
+                                    4. 変更先の高校から新しい受検票を受領（2月13日まで）
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-box">
+                        <h4 class="text-primary mb-md">特別の場合の出願変更</h4>
+                        <p class="text-secondary mb-md">
+                            以下のような特別な事情がある場合、選抜の実施に支障のない限り出願変更が認められます：
+                        </p>
+                        <ul style="line-height: 2; color: var(--text-secondary);">
+                            <li><strong>保護者の転勤等：</strong>保護者の住所移転に伴い、新住所の学区または通学可能な高校への変更</li>
+                            <li><strong>就職の決定：</strong>定時制課程において出願者の就職決定に伴う変更</li>
+                            <li><strong>その他：</strong>高校長が特別の事情であると認めた場合</li>
+                        </ul>
+                        <p class="text-secondary mt-md">
+                            ※特別の場合の変更手続きは、変更先の高校長と協議が必要です。
+                        </p>
+                    </div>
+
+                    <div class="content-box mt-lg">
+                        <h4 class="text-primary mb-md">📅 出願変更状況の発表</h4>
+                        <div class="card-grid">
+                            <div class="card">
+                                <h4 class="card-title">中間発表</h4>
+                                <p class="card-description">
+                                    <strong>1月29日(木) 16:30</strong><br>
+                                    各高校に掲示、学力向上推進課ウェブページで発表
+                                </p>
+                            </div>
+                            <div class="card">
+                                <h4 class="card-title">最終発表</h4>
+                                <p class="card-description">
+                                    <strong>2月12日(木) 10:00</strong><br>
+                                    学力向上推進課ウェブページで発表
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 入学検定料 -->
+        <section class="section">
+            <div class="content-box">
+                <h2 class="text-primary mb-lg">💰 入学検定料</h2>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">💴</div>
+                        <h4 class="card-title">納付方法（道内）</h4>
+                        <p class="card-description">
+                            <strong>北海道収入証紙</strong>を入学願書に貼り付けます。<br>
+                            金額は北海道立学校条例に定められた額です。
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">💳</div>
+                        <h4 class="card-title">納付方法（道外）</h4>
+                        <p class="card-description">
+                            道外からの出願者は、収入証紙の購入が困難な場合：<br>
+                            • オンライン支払<br>
+                            • 定額小為替<br>
+                            による納付が可能です。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="content-box mt-lg" style="background: #fef3c7; border-left: 4px solid #f59e0b;">
+                    <h4 class="text-primary mb-sm">ℹ️ 入学検定料に関する注意</h4>
+                    <ul style="line-height: 2;">
+                        <li>収入証紙は同一高校への出願者分について一括して貼り付けることもできます</li>
+                        <li>出願変更や第2次募集の場合の取扱いについては、教育長通達を参照してください</li>
+                        <li>定額小為替を使用する場合、受取人欄は押印・記入をしないでください</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-links">
+                <a href="index.html" class="footer-link">ホーム</a>
+                <a href="schedule.html" class="footer-link">日程</a>
+                <a href="application.html" class="footer-link">出願手続き</a>
+                <a href="selection.html" class="footer-link">選抜方法</a>
+                <a href="general.html" class="footer-link">一般選抜</a>
+                <a href="recommendation.html" class="footer-link">推薦選抜</a>
+            </div>
+            <p class="text-light">
+                &copy; 2025 北海道道立高等学校入学者選抜ガイド｜令和8年度（2026年度）<br>
+                北海道教育委員会 学校教育局 学力向上推進課
+            </p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
